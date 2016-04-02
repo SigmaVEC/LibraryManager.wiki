@@ -1,5 +1,4 @@
 Welcome to the LibraryManager wiki!
-######Welcome to the sportscafe-android wiki!
 
 #### Java Code Style 
 
@@ -22,9 +21,6 @@ Welcome to the LibraryManager wiki!
 - Constant names use CONSTANT_CASE: all uppercase letters, with words separated by underscores. 
 
 - Boolean variables should contain isPrefix.
-
-- Resource all strings constants in string.xml, colors constants in colors.xml and array constants in arrays.xml
-
 
 Ref : https://google.github.io/styleguide/javaguide.html
 
