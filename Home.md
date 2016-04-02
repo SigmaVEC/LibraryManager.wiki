@@ -29,38 +29,3 @@ Welcome to the LibraryManager wiki!
 Ref : https://google.github.io/styleguide/javaguide.html
 
 
-#### Android Code Style 
-
-- Every string should be inside string.xml.
-
-- Id's of every UI element should be the first attribute.
-
-- Color , styles and other values should be inside respective values xml files.
-
-- Android support version should be v7 except v4 for swipe and refresh.
-
-- Always clean project while pushing it to github.
-
-- Put passwords and sensitive data in gradle.properties(if any)
-
-- Use Fragments to represent a UI screen
-
-- Use Activities just to manage Fragments
-
-- Layout XMLs are code, organize them well
-
-- Use styles to avoid duplicate attributes in layout XMLs
-
-- Use multiple style files to avoid a single huge one
-
-- Keep your colors.xml short and DRY, just define the palette
-
-- Also keep dimens.xml DRY, define generic constants
-
-- Do not make a deep hierarchy of ViewGroups
-
-- Avoid client-side processing for WebViews, and beware of leaks
-
-- Use SharedPreferences for simple persistence, otherwise ContentProviders
-
-- Look this for more guidelines :http://developer.android.com/training/best-performance.html
